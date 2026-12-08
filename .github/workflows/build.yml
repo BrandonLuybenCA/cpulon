@@ -21,7 +21,7 @@ jobs:
         run: |
           xcodebuild \
             -project CPULON.xcodeproj \
-            -target CPULON \
+            -scheme CPULON \
             -configuration Release \
             -destination 'generic/platform=iOS' \
             -derivedDataPath build \

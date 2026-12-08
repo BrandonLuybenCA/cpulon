@@ -25,7 +25,7 @@ LiveContainer wants the IPA unsigned — the CI build never signs it.
 ## Build locally (needs a Mac with Xcode)
 
 ```sh
-xcodebuild -project CPULON.xcodeproj -target CPULON \
+xcodebuild -project CPULON.xcodeproj -scheme CPULON \
   -configuration Release -destination 'generic/platform=iOS' \
   CODE_SIGNING_ALLOWED=NO build
 ```
