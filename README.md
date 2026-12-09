@@ -4,9 +4,16 @@ A custom iPhone browser — Swift + WKWebView. Built by Brandon Luyben.
 
 ## Status
 
-Skeleton only (v0.1.0): one full-screen web view that loads DuckDuckGo.
-No features yet — tabs, bookmarks, history, Lite Mode, AI, optimizers and
-games all come later, one at a time.
+Wave 1 done (v0.2.0): real browser UI — address bar (URLs or DuckDuckGo
+search), tabs (open / close / switch), back / forward / reload / home,
+bookmarks, history, and a start page with quick links. Later waves add
+Lite Mode, tab groups, themes, AI, optimizers and games, one at a time.
+
+## Releases
+
+Each wave ships as a GitHub release with the unsigned `.ipa` attached —
+grab it from the repo front page, import it into LiveContainer, launch it.
+LiveContainer wants the IPA unsigned — the CI build never signs it.
 
 ## Build (CI)
 
