@@ -579,7 +579,7 @@ final class ViewController: UIViewController, WKNavigationDelegate, WKUIDelegate
     private func showList(mode: CPULONListViewController.Mode) {
         let list = CPULONListViewController(mode: mode)
         list.onSelect = { [weak self] urlString in
-            guard let self, let url = URL(string: urlString) else { return }
+            guard let self = self, let url = URL(string: urlString) else { return }
             self.activeWebView.load(URLRequest(url: url))
         }
         let nav = UINavigationController(rootViewController: list)
