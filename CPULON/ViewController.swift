@@ -281,8 +281,8 @@ final class ViewController: UIViewController, WKNavigationDelegate, WKUIDelegate
         view.backgroundColor = .systemBackground
         setupTabStrip()
         setupAddressBar()
-        setupContainer()
         setupBottomBar()
+        setupContainer()
         newTab(select: true)
     }
 
