@@ -7,6 +7,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         _ application: UIApplication,
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
     ) -> Bool {
+        // Start compiling the Lite Mode and ad/tracker content rules so
+        // they are ready (or nearly ready) when the first tab opens.
+        CPULONContentRules.prepare()
         return true
     }
 
