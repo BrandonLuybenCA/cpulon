@@ -10,6 +10,9 @@
 		200000000000000000000010 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000004 /* AppDelegate.swift */; };
 		200000000000000000000011 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000005 /* SceneDelegate.swift */; };
 		200000000000000000000012 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000006 /* ViewController.swift */; };
+		200000000000000000000023 /* CPULONSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000017 /* CPULONSettings.swift */; };
+		200000000000000000000024 /* CPULONCollections.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000018 /* CPULONCollections.swift */; };
+		200000000000000000000025 /* CPULONWave2UI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000019 /* CPULONWave2UI.swift */; };
 		200000000000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000007 /* Assets.xcassets */; };
 		200000000000000000000014 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 200000000000000000000008 /* LaunchScreen.storyboard */; };
 		200000000000000000000015 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 200000000000000000000016 /* WebKit.framework */; };
@@ -20,6 +23,9 @@
 		200000000000000000000004 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		200000000000000000000005 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		200000000000000000000006 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		200000000000000000000017 /* CPULONSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CPULONSettings.swift; sourceTree = "<group>"; };
+		200000000000000000000018 /* CPULONCollections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CPULONCollections.swift; sourceTree = "<group>"; };
+		200000000000000000000019 /* CPULONWave2UI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CPULONWave2UI.swift; sourceTree = "<group>"; };
 		200000000000000000000007 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		200000000000000000000008 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		200000000000000000000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -44,6 +50,9 @@
 				200000000000000000000004 /* AppDelegate.swift */,
 				200000000000000000000005 /* SceneDelegate.swift */,
 				200000000000000000000006 /* ViewController.swift */,
+				200000000000000000000017 /* CPULONSettings.swift */,
+				200000000000000000000018 /* CPULONCollections.swift */,
+				200000000000000000000019 /* CPULONWave2UI.swift */,
 				200000000000000000000007 /* Assets.xcassets */,
 				200000000000000000000008 /* LaunchScreen.storyboard */,
 				200000000000000000000009 /* Info.plist */,
@@ -149,6 +158,9 @@
 				200000000000000000000010 /* AppDelegate.swift in Sources */,
 				200000000000000000000011 /* SceneDelegate.swift in Sources */,
 				200000000000000000000012 /* ViewController.swift in Sources */,
+				200000000000000000000023 /* CPULONSettings.swift in Sources */,
+				200000000000000000000024 /* CPULONCollections.swift in Sources */,
+				200000000000000000000025 /* CPULONWave2UI.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
